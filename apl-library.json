@@ -1,20 +1,20 @@
 {
-  "name": "astral",
-  "package": "astral",
-  "version": "1.0.0",
-  "title": "مكتبة astral — مكتبة astral للغة APL للغة APL",
-  "description": "مكتبة astral للغة APL. كلمات عربية للغة APL تلف حزمة astral.",
-  "entry": "astral_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "astral"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "astral"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-astral"
+ "name": "astral",
+ "package": "astral",
+ "version": "1.0.0",
+ "title": "مكتبة astral للغة APL",
+ "description": "مكتبة astral للغة APL. كلمات عربية للغة APL تلف حزمة astral.",
+ "entry": "astral_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "astral"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "astral"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-astral"
 }
